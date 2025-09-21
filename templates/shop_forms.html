@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+		<title>ADD PRODUCTS FOR SHOP</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+		</style>
+</head>
+<body class="homepage is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header-wrapper">
+					<div class="container">
+
+						<!-- Header -->
+							<header id="header">
+								<div class="inner">
+
+									<!-- Logo -->
+										<h1><a href="index.html" id="logo">FLUFF PUPS DOG FOUNDATION</a></h1>
+
+									<!-- Nav -->
+										<nav id="nav">
+											PRODUCT INFORMATION FOR SHOP
+										</nav>
+								</div>
+							</header><br><br><br>
+
+
+						<h4><b> For parents </b> </h4><br>
+						<form method="post" action="{{ url_for('parents') }}" enctype="multipart/form-data">
+							<b> PRODUCT NAME</b><br><input type="text" name="product_n_parents" maxlength="30" required><br><br>
+							<b> PRODUCT DESCRIPTION</b><br><input type="text" name="product_info_parents" maxlength="75" required><br><br>
+							<b> PRODUCT PRICE in $ </b><br><input type="number" name="product_p_parents" required><br><br>
+							<b> PRODUCT PICTURE </b><br><input type="file" name="product_pic_parents" required><br><br>
+							<input type="submit" name="Submit" value="Submit">
+							<a href="{{ url_for('manage_p_products') }}">Manage All Products </a><br><br><br>
+						</form>
+
+						<h4><b> For the pets</b></h4>
+						<form method="post" action="{{ url_for('dogs') }}" enctype="multipart/form-data">
+							<b> PRODUCT NAME</b><br><input type="text" name="product_n_pets" maxlength="30" required><br><br>
+							<b> PRODUCT DESCRIPTION</b><br><input type="text" name="product_info_pets" maxlength="75" required><br><br>
+							<b> PRODUCT PRICE in $ </b><br><input type="number" name="product_p_pets" required><br><br>
+							<b> PRODUCT PICTURE </b><br><input type="file" name="product_pic_pets" required><br><br>
+							<input type="submit" name="Submit" value="Submit">
+							<a href="{{ url_for('manage_pets_products') }}">Manage All Products </a>
+<!--
+
+
+
+						</form>
+					</div>
+				</div>
+		</div>
+</body>
+</html>

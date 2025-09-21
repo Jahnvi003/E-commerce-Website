@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+		<title>DONATE - FLUFF PUPS</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+		</style>
+	</head>
+
+<body class="homepage is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header-wrapper">
+					<div class="container">
+
+						<!-- Header -->
+							<header id="header">
+								<div class="inner">
+
+									<!-- Logo -->
+										<h1><a href="{{ url_for('webpage') }}" id="logo">FLUFF PUPS DOG FOUNDATION</a></h1>
+
+									<!-- Nav -->
+										<nav id="nav">
+											<ul>
+												<li class="current_page_item"><a href="{{ url_for('webpage') }}">Home</a></li>
+												<li>
+													<a href="#">Shop</a>
+													<ul>
+														<li><a href="{{ url_for('shop_parents') }}">For Pawrents</a></li>
+														<li><a href="{{ url_for('shop_dogs') }}">For Fur babies</a></li>
+													</ul>
+												</li>
+												<li><a href="{{ url_for('adopt_fluff') }}">Adopt A Fluff</a></li>
+												<li><a href="{{ url_for('donate') }}">Donate</a></li>
+												<li><a href="{{ url_for('rescue_center') }}">Rescue Center</a></li>
+											</ul>
+										</nav>
+                                </div>
+                            </header>
+
+								<br><br><br><br>
+                                <h2><center><b>MAKE A DONATION!</b></center> </h2><br><br><br><br><br><br><br>
+                                <center><a href="{{ url_for('donate_cc') }}" class="button icon solid fa-info-circle">Donate via Credit Card</a>
+                                <a href="https://www.paypal.com/in/home" class="button icon solid fa-info-circle">Donate via PayPal</a>
+                                    <a href="https://venmo.com/account/sign-in?next=%2F" class="button icon solid fa-info-circle">Donate via Venmo</a></center>
+					</div>
+				</div></div>
+
+							<div id="footer-wrapper">
+					<footer id="footer" class="container">
+						<div class="row">
+							<div class="col-3 col-6-medium col-12-small">
+
+								<!-- Links -->
+									<section>
+										<img src="/static/images/fluffpups.jpeg" width="400px" height="450px">
+
+									</section>
+
+							</div>
+							<div class="col-3 col-6-medium col-12-small">
+
+								<!-- Links -->
+
+
+								<!-- Links -->
+
+
+							</div>
+							<div class="col-6 col-12-medium imp-medium">
+
+								<!-- About -->
+									<section>
+										<h4><strong>Fluff Pups</strong> A Dog foundation</h4>
+										<p>Hi! This is <strong>Fluff Pups</strong>, a dog foundation that rescues and
+											helps the rescued dogs to find their families!.</p>
+<!--										<a href="#" class="button alt icon solid fa-arrow-circle-right">Learn More</a>-->
+									</section>
+
+								<!-- Contact -->
+									<section>
+										<h2>Get in touch</h2>
+										<div>
+											<div class="row">
+												<div class="col-6 col-12-small">
+													<dl class="contact">
+														<dt>Twitter</dt>
+														<dd><a href="#">@fluff_pups</a></dd>
+														<dt>Facebook</dt>
+														<dd><a href="#">facebook.com/fluff_pups</a></dd>
+														<dt>Email</dt>
+														<dd>
+															<a href="#"  id="emaillink" onclick="openGmailinbox()">Click here to open Gmail Inbox</a>
+															<script>
+																function  openGmailinbox(){
+<!--
+
+																var gmailInboxUrl='https://mail.google.com/mail/u/0/';
+<!--
+																window.open(gmailInboxUrl,'_blank');
+																}
+															</script>
+														</dd>
+													</dl>
+												</div>
+												<div class="col-6 col-12-small">
+													<dl class="contact">
+														<dt>Rescue Center ADDRESS</dt>
+														<dd>
+
+															Chandigarh<br />
+															India
+														</dd>
+														<dt>Phone</dt>
+														<dd>XXXXX-XXXXX</dd>
+													</dl>
+												</div>
+											</div>
+										</div>
+									</section>
+
+							</div>
+							<div class="col-12">
+								<div id="copyright">
+									<ul class="menu">
+										<li>&copy; All rights reserved</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</footer>
+				</div>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="/static/assets/js/jquery.min.js"></script>
+			<script src="/static/assets/js/jquery.dropotron.min.js"></script>
+			<script src="/static/assets/js/browser.min.js"></script>
+			<script src="/static/assets/js/breakpoints.min.js"></script>
+			<script src="/static/assets/js/util.js"></script>
+			<script src="/static/assets/js/main.js"></script>
+
+	</body>
+</html>
+

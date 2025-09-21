@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Welcome Admin</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+		</style>
+	</head>
+    <body class="homepage is-preload">
+	<div id="page-wrapper">
+<!--		&lt;!&ndash; Header &ndash; &gt;-->
+		<div id="header-wrapper">
+			<div class="container">
+<!--				&lt;!&ndash; Header &ndash;&gt;-->
+				<header id="header">
+					<div class="inner">
+
+<!--						&lt;!&ndash; Logo &ndash;&gt;-->
+						<h1><a href="#" id="logo"> Welcome Admin!</a></h1>
+<!--						&lt;!&ndash; Nav &ndash;&gt;-->
+						<nav id="nav">
+							<ul>
+
+								<li>
+													<a href="{{ url_for('product_info') }}">Add Items for Shop</a>
+
+												</li>
+												<li><a href="{{ url_for('dog_info') }}">Add DOgs for adoption</a></li>
+<!--												<li><a href="right-sidebar.html">Donate</a></li>-->
+												<li><a href="{{ url_for('center_info') }}">Add Centers for Rescue</a></li>
+												<li><a href="{{ url_for('admin_logout') }}">Log Out</a></li>
+											</ul>
+										</nav>
+
+								</div>
+							</header>
+				<div id="banner">
+								<h2><strong>Welcome {{ session['user'] }} !<br> Fluff Pups Management
+								<br>
+									<br>
+									<a href="{{ url_for('adoption_requests') }}" class="button icon solid fa-info-circle">ADOPTION REQUESTS </a>
+								</strong>
+								</h2>
+							</div>
+
+					</div>
+				</div>
+	</div>
+	</body>
+</html>

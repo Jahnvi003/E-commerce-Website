@@ -1,0 +1,269 @@
+<!DOCTYPE HTML>
+<!--
+	ZeroFour by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>ADOPT A FLUFF PUP!</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets//css/main.css" />
+	</head>
+	<body class="left-sidebar is-preload">
+		<a id="page-wrapper"></a>
+
+			<!-- Header Wrapper -->
+				<div id="header-wrapper">
+					<div class="container">
+
+						<!-- Header -->
+							<header id="header">
+								<div class="inner">
+
+									<!-- Logo -->
+										<h1><a href="{{ url_for('webpage') }}" id="logo">FLUFF PUPS DOG FOUNDATION</a></h1>
+
+									<!-- Nav -->
+										<nav id="nav">
+											<ul>
+												<li class="current_page_item"><a href="{{ url_for('webpage') }}">Home</a></li>
+												<li>
+													<a href="#">Shop</a>
+													<ul>
+														<li><a href="{{ url_for('shop_parents') }}">For Pawrents</a></li>
+														<li><a href="{{ url_for('shop_dogs') }}">For Fur babies</a></li>
+													</ul>
+												</li>
+												<li><a href="{{ url_for('adopt_fluff') }}">Adopt A Fluff</a></li>
+												<li><a href="{{ url_for('donate') }}">Donate</a></li>
+												<li><a href="{{ url_for('rescue_center') }}">Rescue Center</a></li>
+											</ul>
+										</nav>
+
+								</div>
+							</header>
+
+					</div>
+				</div>
+
+			<!-- Main Wrapper -->
+				<div id="main-wrapper">
+					<div class="wrapper style2">
+						<div class="inner">
+							<div class="container">
+								<div class="row">
+									<div class="col-4 col-12-medium">
+										<div id="sidebar">
+
+											<!-- Sidebar -->
+
+<!--												<section>-->
+<!--													<header class="major">-->
+<!--														<h2>Adoption Application</h2>-->
+<!--													</header>-->
+<!--													<p>If you find a dog you love and wish to adopt, you must download and fill out the application form with-->
+<!--													all you details and mention the dog that you wish to adopt</p>-->
+<!--													<footer>-->
+<!--														<a class="button icon solid fa-info-circle"> Fill Out the Application </a>-->
+<!--													</footer>-->
+<!--												</section>-->
+
+												<section>
+													<header class="major">
+														<h2>Recently adopted dogs</h2>
+													</header>
+													<ul class="style2">
+														<li><img src="https://images.pexels.com/photos/1612846/pexels-photo-1612846.jpeg?auto=compress&cs=tinysrgb&w=600"alt="" width="300" height="400"/><br>
+															<b>Mia, 4 years old</b>
+														</li><br><br>
+														<li><img src="https://images.pexels.com/photos/16610587/pexels-photo-16610587/free-photo-of
+														-bichon-frise-dog-with-a-red-harness.jpeg?auto=compress&cs=t" alt="" width="300" height="300"/><br>
+														 <b>Dune, 2 years old</b>
+														</li><br><br>
+														<li><img src="https://images.pexels.com/photos/16615574/pexels-photo-16615574
+														/free-photo-of-puppy-between-legs.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="300"/><br>
+														<b>Bear, 4 months old</b></li><br><br>
+														<li><img src="https://images.pexels.com/photos/1448055/pexels-photo-1448055.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="400"/><br>
+														<b>Leana, 8 months old</b></li><br><br>
+														<li><img src="https://images.pexels.com/photos/5749122/pexels-photo-5749122.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="400"/><br>
+														<b>Pookie, 2.5 years old</b></li><br><br>
+														<li><img src="https://images.pexels.com/photos/12815723/pexels-
+														photo-12815723.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="400"/><br>
+														<b>Allie, 3 years old.</b></li><br><br>
+														<li><img src="https://images.pexels.com/photos/8499434/pexels-photo-8499434.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="200"/><br>
+														<b>Buddy, 7 years old</b></li><br><br>
+														<li><img src="https://images.pexels.com/photos/5763574/pexels-photo-5763574.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="400"/> <br>
+														<b>Willow, 5 years old.</b></li><br><br>
+														<li><img src="https://images.pexels.com/photos/11885342/pexels-photo-11885342.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="400"/> <br>
+															<b>Bubble, 4 years old and Buck, 3 years old.</b></li><br><br>
+														<li><img src="https://images.pexels.com/photos/7268577/pexels-photo-7268577.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="400" /> <br>
+														 <b>Benji, 9 years old.</b></li>
+													</ul>
+<!--													-->
+												</section>
+
+										</div>
+									</div>
+									<div class="col-8 col-12-medium imp-medium">
+										<div id="content">
+
+											<!-- Content -->
+
+												<article>
+													<header class="major">
+														<h2>ADOPT A FLUFF PUP!</h2>
+														<p>OUR AVAILABLE FLUFF RESCUES</p>
+													</header>
+													<div class="wrapper style3">
+														<div class="inner">
+															<div class="container">
+																<div class="row">
+										<!-- Article list -->
+																	<section class="box article-list">
+
+
+												<!-- Excerpt -->
+																		<article class="box excerpt">
+																			{% for i in rows: %}
+																			<div>
+<!--																				Name : {{ i[1] }}-->
+<!--																				<br>-->
+																				<img src="/static/images/{{ i[6] }} " width="300px" height="400px">
+																				<br>
+																				{{ i[1] }},
+																				{{ i[2] }},
+																				{{ i[3] }} years old,
+																				{{ i[4] }} lbs.
+																				<br>
+																				{{ i[5] }}
+																				<br>
+																				<b>Start the adoption process for {{ i[1] }}!</b>
+																				<footer>
+																					<a href="{{ url_for('application',id=i[0]) }}" class="button icon solid fa-info-circle">Application</a>
+																				</footer>
+
+
+																				<br>
+																				<br>
+																				<br>
+
+																			</div>
+																			{% endfor %}
+
+
+																		</article>
+																	</section>
+																</div>
+															</div>
+														</div>
+													</div>
+												</article>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+
+<br><br><br><br>
+			<!-- Footer Wrapper -->
+			<div id="footer-wrapper">
+					<footer id="footer" class="container">
+						<div class="row">
+							<div class="col-3 col-6-medium col-12-small">
+
+								<!-- Links -->
+									<section>
+										<img src="/static/images/fluffpups.jpeg" width="400px" height="450px">
+
+									</section>
+
+							</div>
+							<div class="col-3 col-6-medium col-12-small">
+
+								<!-- Links -->
+
+
+								<!-- Links -->
+
+
+							</div>
+							<div class="col-6 col-12-medium imp-medium">
+
+								<!-- About -->
+									<section>
+										<h4><strong>Fluff Pups</strong> A Dog foundation</h4>
+										<p>Hi! This is <strong>Fluff Pups</strong>, a dog foundation that rescues and
+											helps the rescued dogs to find their families!.</p>
+<!--										<a href="#" class="button alt icon solid fa-arrow-circle-right">Learn More</a>-->
+									</section>
+
+								<!-- Contact -->
+									<section>
+										<h2>Get in touch</h2>
+										<div>
+											<div class="row">
+												<div class="col-6 col-12-small">
+													<dl class="contact">
+														<dt>Twitter</dt>
+														<dd><a href="#">@fluff_pups</a></dd>
+														<dt>Facebook</dt>
+														<dd><a href="#">facebook.com/fluff_pups</a></dd>
+														<dt>Email</dt>
+														<dd>
+															<a href="#"  id="emaillink" onclick="openGmailinbox()">Click here to open Gmail Inbox</a>
+															<script>
+																function  openGmailinbox(){
+<!--
+
+																var gmailInboxUrl='https://mail.google.com/mail/u/0/';
+<!--
+																window.open(gmailInboxUrl,'_blank');
+																}
+															</script>
+														</dd>
+													</dl>
+												</div>
+												<div class="col-6 col-12-small">
+													<dl class="contact">
+														<dt>Rescue Center ADDRESS</dt>
+														<dd>
+															Chandigarh<br />
+															India
+														</dd>
+														<dt>Phone</dt>
+														<dd>XXXXX-XXXXX</dd>
+													</dl>
+												</div>
+											</div>
+										</div>
+									</section>
+
+							</div>
+							<div class="col-12">
+								<div id="copyright">
+									<ul class="menu">
+										<li>&copy;  All rights reserved</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</footer>
+				</div>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="/static/assets/js/jquery.min.js"></script>
+			<script src="/static/assets/js/jquery.dropotron.min.js"></script>
+			<script src="/static/assets/js/browser.min.js"></script>
+			<script src="/static/assets/js/breakpoints.min.js"></script>
+			<script src="/static/assets/js/util.js"></script>
+			<script src="/static/assets/js/main.js"></script>
+
+	</body>
+</html>

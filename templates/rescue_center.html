@@ -1,0 +1,238 @@
+<!DOCTYPE HTML>
+<!--
+	ZeroFour by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>RESCUE CENTER - FLUFF PUP DOG FOUNDATION</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets//css/main.css" />
+	</head>
+	<body class="no-sidebar is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header Wrapper -->
+				<div id="header-wrapper">
+					<div class="container">
+
+						<!-- Header -->
+							<header id="header">
+								<div class="inner">
+
+									<!-- Logo -->
+										<h1><a href="{{ url_for('webpage') }}" id="logo">Fluff Pups Dog foundation</a></h1>
+
+									<!-- Nav -->
+									<nav id="nav">
+											<ul>
+												<li class="current_page_item"><a href="{{ url_for('webpage') }}">Home</a></li>
+												<li>
+													<a href="#">Shop</a>
+													<ul>
+														<li><a href="{{ url_for('shop_parents') }}">For Pawrents</a></li>
+														<li><a href="{{ url_for('shop_dogs') }}">For Fur babies</a></li>
+													</ul>
+												</li>
+												<li><a href="{{ url_for('adopt_fluff') }}">Adopt A Fluff</a></li>
+												<li><a href="{{ url_for('donate') }}">Donate</a></li>
+												<li><a href="{{ url_for('rescue_center') }}">Rescue Center</a></li>
+											</ul>
+										</nav>
+
+								</div>
+							</header>
+
+					</div>
+				</div>
+
+			<!-- Main Wrapper -->
+				<div id="main-wrapper">
+					<div class="wrapper style2">
+						<div class="inner">
+							<div class="container">
+								<div id="content">
+
+									<!-- Content -->
+
+										<article>
+											<header class="major">
+												<h2>Fluff Pups rescue center</h2>
+												<p>Where are little angels thrive...</p>
+											</header>
+
+
+											<p>Every year, countless dogs find themselves in dire circumstances, abandoned, neglected, or in desperate
+												need of a new home. In the face of this heartbreaking reality, our rescue center has emerged as a beacon of
+												hope and compassion, dedicated to the welfare and well-being of these remarkable creatures. We invite you
+												to delve into the world of our dog rescue center, exploring the mission, the tireless efforts, and the remarkable
+												stories that unfold within its walls. </p>
+
+
+											<p>At Fluff Pups, our primary objective is to provide a safe haven for dogs in need. Whether they come from overcrowded shelters,
+												abusive environments, or are found as strays, we aim to give them a second chance at a fulfilling life. Our dedicated team of
+												staff and volunteers works tirelessly to ensure that each dog receives the care, attention, and love they deserve.</p>
+
+											<p>The dogs that enter our rescue center receive comprehensive care tailored to their individual needs. Upon arrival,
+												each dog undergoes a thorough health examination by our veterinary team. They are vaccinated, dewormed, and treated for any medical
+												conditions or injuries. Our center provides a nurturing environment that promotes physical and emotional healing, helping dogs regain
+												their trust in humans and rediscover their zest for life. </p>
+
+											<p>Many of the dogs who arrive at Fluff Pups rescue center have experienced trauma or neglect, making socialization and rehabilitation a crucial
+												aspect of our work. We have a dedicated team of dog trainers and behaviorists who design personalized rehabilitation programs for each dog,
+												focusing on building trust, teaching basic commands, and addressing any behavioral issues. By providing a structured and supportive environment,
+												we help our furry friends overcome their past traumas and prepare them for a successful transition into loving forever homes.</p>
+
+											<p>One of the most rewarding aspects of our work is matching our rescued dogs with loving adoptive families. We carefully screen potential adopters,
+												ensuring they are prepared to provide a suitable home environment and the necessary commitment for a dog's lifelong care. We educate potential
+												adopters on responsible pet ownership and provide ongoing support even after the adoption process is complete. Our goal is to make forever matches
+												that result in lasting happiness for both the dogs and their new families.</p>
+
+											<p>In addition to our primary mission of rescuing and rehabilitating dogs, we strongly believe in the power of community outreach and education.
+												We organize workshops, seminars, and public events to raise awareness about responsible pet ownership, the importance of spaying and neutering,
+												and the benefits of adopting rescue dogs. By fostering a culture of compassion and empathy, we hope to create a society that values and cares for all animals.</p>
+
+											<p>Our rescue center thrives on the generous support of volunteers and donors. We welcome individuals from all walks of life to join our team and make
+												a difference in the lives of these deserving animals. From walking and socializing dogs to assisting with administrative tasks or fundraising events,
+												there are numerous ways to contribute. Additionally, monetary donations, supplies, and sponsorships help us continue our vital work.</p>
+
+											<p>	The rescue center for dogs stands as a testament to the power of compassion and second chances. By providing a safe haven, comprehensive care, and rehabilitation, we strive to transform the lives
+											of dogs in need. Through responsible adoption, community outreach, and the support of volunteers and donors, we can create a world where every dog has a loving
+											and forever home. Join us in our mission, and together, let's make a difference, one wagging tail at a time.</p>
+
+
+											{% for i in rows: %}
+											<div>
+
+												<br>
+												<b>{{ i[1] }}, {{ i[2] }}</b>
+												<br>
+												<img src="/static/images/{{ i[6] }}" width="500px" height="300px">
+												<br>
+													Number of dogs currently in this center : {{ i[3] }}
+												<br>
+												{{ i[5] }}<br>
+												Contact-details: {{ i[4] }}
+												<br>
+												<br>
+											</div>
+											{% endfor %}
+
+
+											
+										</article>
+
+<!--														<img src="https://images.pexels.com/photos/16465591/pexels-photo-16465591/free-photo-of-dog-in-shelter.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="200" />-->
+<!--														<img src="https://images.pexels.com/photos/16465622/pexels-photo-16465622/free-photo-of-cute-dog-standing-by-steel-fence.jpeg?auto=compress&cs=tinys" alt="" width="300" height="200" />-->
+<!--														<img src="https://images.pexels.com/photos/3215610/pexels-photo-3215610.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="200" />-->
+<!--														<img src="https://images.pexels.com/photos/46523/swiss-shepherd-dog-dog-white-animal-46523.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="200" />-->
+<!--														<img src="https://images.pexels.com/photos/6364522/pexels-photo-6364522.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="200" />-->
+<!--														<img src="https://images.pexels.com/photos/1383813/pexels-photo-1383813.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" width="300" height="200" />-->
+
+								</div>
+							</div>
+
+						</div>
+					</div>
+				</div>
+
+			<!-- Footer Wrapper -->
+				<div id="footer-wrapper">
+					<footer id="footer" class="container">
+						<div class="row">
+							<div class="col-3 col-6-medium col-12-small">
+
+								<!-- Links -->
+									<section>
+										<img src="/static/images/fluffpups.jpeg" width="400px" height="450px">
+
+									</section>
+
+							</div>
+							<div class="col-3 col-6-medium col-12-small">
+
+								<!-- Links -->
+
+
+								<!-- Links -->
+
+
+							</div>
+							<div class="col-6 col-12-medium imp-medium">
+
+								<!-- About -->
+									<section>
+										<h4><strong>Fluff Pups</strong> A Dog foundation</h4>
+										<p>Hi! This is <strong>Fluff Pups</strong>, a dog foundation that rescues and
+											helps the rescued dogs to find their families!.</p>
+<!--										<a href="#" class="button alt icon solid fa-arrow-circle-right">Learn More</a>-->
+									</section>
+
+								<!-- Contact -->
+									<section>
+										<h2>Get in touch</h2>
+										<div>
+											<div class="row">
+												<div class="col-6 col-12-small">
+													<dl class="contact">
+														<dt>Twitter</dt>
+														<dd><a href="#">@fluff_pups</a></dd>
+														<dt>Facebook</dt>
+														<dd><a href="#">facebook.com/fluff_pups</a></dd>
+														<dt>Email</dt>
+														<dd>
+															<a href="#"  id="emaillink" onclick="openGmailinbox()">Click here to open Gmail Inbox</a>
+															<script>
+																function  openGmailinbox(){
+<!--
+
+																var gmailInboxUrl='https://mail.google.com/mail/u/0/';
+<!--
+																window.open(gmailInboxUrl,'_blank');
+																}
+															</script>
+														</dd>
+													</dl>
+												</div>
+												<div class="col-6 col-12-small">
+													<dl class="contact">
+														<dt>Rescue Center ADDRESS</dt>
+														<dd>
+
+															Chandigarh<br />
+															India
+														</dd>
+														<dt>Phone</dt>
+														<dd>XXXXX-XXXXX</dd>
+													</dl>
+												</div>
+											</div>
+										</div>
+									</section>
+
+							</div>
+							<div class="col-12">
+								<div id="copyright">
+									<ul class="menu">
+										<li>&copy;  All rights reserved</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</footer>
+				</div>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="/static/assets/js/jquery.min.js"></script>
+			<script src="/static/assets/js/jquery.dropotron.min.js"></script>
+			<script src="/static/assets/js/browser.min.js"></script>
+			<script src="/static/assets/js/breakpoints.min.js"></script>
+			<script src="/static/assets/js/util.js"></script>
+			<script src="/static/assets/js/main.js"></script>
+
+	</body>
+</html>

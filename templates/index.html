@@ -1,0 +1,330 @@
+<!DOCTYPE HTML>
+<!--
+	ZeroFour by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>FLUFF PUPS</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+		</style>
+	</head>
+	<body class="homepage is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header-wrapper">
+					<div class="container">
+
+						<!-- Header -->
+							<header id="header">
+								<div class="inner">
+
+									<!-- Logo -->
+										<h1><a href="{{ url_for('webpage') }}" id="logo">FLUFF PUPS DOG FOUNDATION</a></h1>
+
+									<!-- Nav -->
+										<nav id="nav">
+											<ul>
+												<li class="current_page_item"><a href="{{ url_for('webpage') }}">Home</a></li>
+												<li>
+													<a href="#">Shop</a>
+													<ul>
+														<li><a href="{{ url_for('shop_parents') }}">For Pawrents</a></li>
+														<li><a href="{{ url_for('shop_dogs') }}">For Fur babies</a></li>
+													</ul>
+												</li>
+												<li><a href="{{ url_for('adopt_fluff') }}">Adopt A Fluff</a></li>
+												<li><a href="{{ url_for('donate') }}">Donate</a></li>
+												<li><a href="{{ url_for('rescue_center') }}">Rescue Center</a></li>
+											</ul>
+										</nav>
+
+								</div>
+							</header>
+
+						<!-- Banner -->
+							<div id="banner">
+								<h2><strong>FLUFF PUPs: </strong><br> Adopt, Donate, Shop!
+								<br />
+								Rewrite the life of a dog by showering some love! </h2>
+								<h4 class="font-color">MEET OUR ADORABLE fluffies</h4><br><br><br>
+								<a href="{{ url_for('adopt_fluff') }}" class="button large icon solid fa-check-circle">Click Here To Meet our Adoptable FLUFFs </a><br>
+							</div>
+
+					</div>
+				</div>
+
+			<!-- Main Wrapper -->
+				<div id="main-wrapper">
+					<div class="wrapper style1">
+						<div class="inner">
+
+							<!-- Feature 1 -->
+								<section class="container box feature1">
+									<div class="row">
+										<div class="col-12">
+											<header class="first major">
+												<h2>THE SAFE HAVEN FOR OUR FLUFFS...</h2>
+												<p>The fluff pups rescue center provides the best services to the rescues...</p>
+											</header>
+										</div>
+										<div class="col-4 col-12-medium">
+											<section>
+												<a href="#" class="image featured"><img src="https://images.pexels.com/photos/7474854/pexels-photo-7474854.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" /></a>
+<!--												<header class="second icon solid fa-user">-->
+
+													<p> <b>Best Medical Treatments </b></p>
+<!--												</header>-->
+											</section>
+										</div>
+										<div class="col-4 col-12-medium">
+											<section>
+												<a href="#" class="image featured"><img src="https://images.pexels.com/photos/978947/pexels-photo-978947.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" /></a>
+<!--												<header class="second icon solid fa-cog">-->
+													<p><b>Provision of best food and treats</b></p>
+<!--												</header>-->
+											</section>
+										</div>
+										<div class="col-4 col-12-medium">
+											<section>
+												<a href="#" class="image featured"><img src="https://images.pexels.com/photos/7210458/pexels-photo-7210458.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" /></a>
+<!--												<header class="second icon solid fa-chart-bar">-->
+													<p><b>We train with love and care!</b></p>
+<!--												</header>-->
+											</section>
+										</div>
+										<div class="col-12">
+											<p>We keep our dogs healthy and happy by providing them with the best of the facilities. Our dogs are trained with
+												love and care and no harm is ever done to them.<br> The pups that are rescued are first tested and given the best
+												medical treatments. Dogs are sensitive beings and need very extra care while going through any kind of sickness.<br>
+
+												Our team makes sure that the pups are being treated with all the extra love. The Fluff Pups rescue center also has its own
+												dog nutritionist with the help of whom, the dogs are provided with all the good food. If you wish to adopt one of our Fluff Pups,
+												and meet them up close, visit our rescue centre and meet discover your new member of the family.
+											</p>
+											<footer>
+													<a href="{{ url_for('rescue_center') }}" class="button medium icon solid fa-arrow-circle-right">Read more about our rescue center</a>
+											</footer>
+										</div>
+									</div>
+								</section>
+
+						</div>
+					</div>
+					<div class="wrapper style2">
+						<div class="inner">
+
+							<!-- Feature 2 -->
+								<section class="container box feature2">
+									<div class="row">
+										<div class="col-6 col-12-medium">
+											<section>
+												<header class="major">
+													<h2>Help Our Fluffs</h2>
+													<p>The Fluff Pups is a 100% non-profit foundation, where all the donated money is involved in the welfare of the dogs</p>
+												</header>
+												<p>We wish to create a better world for our little fur angels. As more and more dogs are being rescued day by day, we wish to expand in various areas ao that we could provide a better lifestyle to the pups. Help us improve the lifestyle of the dogs by donating.   </p>
+												<footer>
+													<a href="{{ url_for('donate') }}" class="button medium icon solid fa-arrow-circle-right">Click Here to Donate</a>
+												</footer>
+											</section>
+										</div>
+										<div class="col-6 col-12-medium">
+											<section>
+												<header class="major">
+													<h2>Shop merch</h2>
+													<p>Buy an array of products for yourselves and for your fur babies and indirectly help us improve for our fur babies </p>
+												</header>
+												<p> We provide multiple products for both the Paw Parents and the fluffs to choose from. There are also options to customise your products with small details. No animals were harmed in the manufacturing of these products. All the profits are 100% used in the goodwill of the dogs .</p>
+												<footer>
+													 <a class="button medium icon solid fa-arrow-circle-right">Shop Here</a>
+													<ul>
+														<li><a href="{{ url_for('shop_parents') }}"><b>For Pawrents</b></a></li>
+														<li><a href="{{ url_for('shop_dogs') }}"><b>For Fur babies</b></a></li>
+													</ul>
+												</footer>
+											</section>
+										</div>
+									</div>
+								</section>
+
+							</div>
+					</div>
+					<div class="wrapper style3">
+						<div class="inner">
+							<div class="container">
+								<div class="row">
+										<!-- Article list -->
+											<section class="box article-list">
+												<h2 class="icon fa-file-alt">Top Stories</h2>
+
+												<!-- Excerpt -->
+													<article class="box excerpt">
+														<a class="image left"><img src="https://images.pexels.com/photos/305197/pexels-photo-305197.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" /></a>
+														<div>
+															<header>
+																<h2>Joey's backyard discoveries</h2>
+															</header>
+															<p>Our Little Joey, 2 years old, a rescue who had been adopted recently, and is certainly loving his new family
+																 discovered that there is a little lawn at his new home where
+																he can easily dig up all the mud he wants to, but he has to keep an eye out towards the back door
+															so that if the little tunnel he has made is ever discovered by his hoomans, he
+															could just sit there and look good and all will be forgiven without even asking for forgiveness.
+															But then they'll make you take a bath, which in Joey's opinion, is a punishment. </p>
+														</div>
+													</article>
+
+												<!-- Excerpt -->
+													<article class="box excerpt">
+														<a class="image left"><img src="https://images.pexels.com/photos/416204/pexels-photo-416204.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" /></a>
+														<div>
+															<header>
+																<h2> Stevie and Kenny's walk routines</h2>
+															</header>
+															<p> Stevie and Kenny, 5 years and 4 years old, respectively, are the best of friends and
+															you cannot separate them even for a millisecond. Hence their walk routines include them being
+															silly and constantly bumping into each other just for the fun of it. They both are in
+															training for the time being but we think that they have made it very very clear
+															 that if one of them gets adopted, then the other will have to be adopted by the same family.
+															Or else, there is going to be a world war III waiting to be raged.</p>
+														</div>
+													</article>
+
+												<!-- Excerpt -->
+													<article class="box excerpt">
+														<a class="image left"><img src="https://images.pexels.com/photos/1612858/pexels-photo-1612858.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" /></a>
+														<div>
+															<header>
+																<h2>Addy's escapades</h2>
+															</header>
+															<p>Addy is a rescue, 3 years old, who has been adopted by a very beautiful family and
+															 safe to say that he is loving his new family. They take him everywhere with them and he also comes
+															and visits his friends at the center from time to time. Recently, he went to the beach house that his family owns
+																and as it can be seen, someone loved being near the ocean, or rather, <i> in </i> the ocean. His family informed us that
+															there was a lot of whining and tantrums when it was time to go back home. We think Addy has found his
+															favourite place in the world. THE BEACH!</p>
+														</div>
+													</article>
+														<a href="{{ url_for('adopt_fluff') }}" class="button medium icon solid fa-arrow-circle-right">Click Here to adopt your Fluff</a>
+
+
+
+											</section>
+<!--									<header>-->
+<!--										<h2> Subscribe to our newsletter to know more about our pups</h2>-->
+<!--									</header>-->
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+			<!-- Footer Wrapper -->
+				<div id="footer-wrapper">
+					<footer id="footer" class="container">
+						<div class="row">
+							<div class="col-3 col-6-medium col-12-small">
+
+								<!-- Links -->
+									<section>
+										<img src="/static/images/fluffpups.jpeg" width="400px" height="450px">
+
+									</section>
+
+							</div>
+							<div class="col-3 col-6-medium col-12-small">
+
+								<!-- Links -->
+
+
+								<!-- Links -->
+
+
+							</div>
+							<div class="col-6 col-12-medium imp-medium">
+
+								<!-- About -->
+									<section>
+										<h4><strong>Fluff Pups</strong> A Dog foundation</h4>
+										<p>Hi! This is <strong>Fluff Pups</strong>, a dog foundation that rescues and
+											helps the rescued dogs to find their families!.</p>
+<!--										<a href="#" class="button alt icon solid fa-arrow-circle-right">Learn More</a>-->
+									</section>
+
+								<!-- Contact -->
+									<section>
+										<h2>Get in touch</h2>
+										<div>
+											<div class="row">
+												<div class="col-6 col-12-small">
+													<dl class="contact">
+														<dt>Twitter</dt>
+														<dd><a href="https://twitter.com/fluffpups_">@fluffpups_</a></dd>
+														<dt>Facebook</dt>
+														<dd><a href="#">facebook.com/fluff_pups</a></dd>
+														<dt>Email</dt>
+														<dd>
+															<a href="#"  id="emaillink" onclick="openGmailinbox()">Click here to open Gmail Inbox</a>
+															<script>
+																function  openGmailinbox(){
+<!--
+
+																var gmailInboxUrl='https://mail.google.com/mail/u/0/';
+<!--
+																window.open(gmailInboxUrl,'_blank');
+																}
+															</script>
+														</dd>
+													</dl>
+												</div>
+												<div class="col-6 col-12-small">
+													<dl class="contact">
+														<dt>Rescue Center ADDRESS</dt>
+														<dd>
+
+															Chandigarh<br />
+															India
+														</dd>
+														<dt>Phone</dt>
+														<dd>XXXXX-XXXXX</dd>
+													</dl>
+												</div>
+											</div>
+										</div>
+									</section>
+
+							</div>
+							<div class="col-12">
+								<div id="copyright">
+									<ul class="menu">
+										<li>&copy; All rights reserved</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</footer>
+				</div>
+
+		</div>
+
+		<!-- Scripts -->
+			<script src="/static/assets/js/jquery.min.js"></script>
+			<script src="/static/assets/js/jquery.dropotron.min.js"></script>
+			<script src="/static/assets/js/browser.min.js"></script>
+			<script src="/static/assets/js/breakpoints.min.js"></script>
+			<script src="/static/assets/js/util.js"></script>
+			<script src="/static/assets/js/main.js"></script>
+
+	</body>
+</html>

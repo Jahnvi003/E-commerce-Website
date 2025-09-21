@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+		<title>FLUFF PUPS</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+		</style>
+
+</head>
+
+    <body class="homepage is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header-wrapper">
+					<div class="container">
+
+						<!-- Header -->
+							<header id="header">
+								<div class="inner">
+
+									<!-- Logo -->
+										<h1><a href="index.html" id="logo">FLUFF PUPS DOG FOUNDATION</a></h1>
+
+									<!-- Nav -->
+										<nav id="nav">
+											<h4><b>Dog Information</b></h4>
+										</nav>
+
+								</div>
+							</header><br><br>
+  <form method="post" action="{{ url_for('add_dog') }}" enctype="multipart/form-data">
+      <b>Dog name</b><br> <input type="text" name="dog_name" maxlength="20" required><br><br>
+      <b>Dog type/breed</b><br> <input type="text" name="dog_type" required><br><br>
+      <b>Dog age</b><br> <input type="number" name="dog_age" min="0" max="20" required><br><br>
+      <b>Dog weight in lbs</b><br> <input type="number" name="dog_weight" required><br><br>
+      <b>Dog picture</b><br> <input type="file" name="dog_pic" width=""><br><br>
+      <b>Dog information</b><br><input type="text" name="dog_inform" size="200" required><br><br>
+      <input type="Submit" name="Submit" value="Submit">
+	  <a href="{{ url_for('manage_dogs') }}">Manage All Dogs </a>
+
+  </form>
+					</div>
+				</div>
+		</div>
+	</body>
+</html>

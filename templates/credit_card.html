@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+		<title>DONATE - VIA CREDIT CARD</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+		</style>
+	</head>
+<body class="homepage is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header-wrapper">
+					<div class="container">
+
+						<!-- Header -->
+							<header id="header">
+								<div class="inner">
+
+									<!-- Logo -->
+										<h1><a href="{{ url_for('webpage') }}" id="logo">FLUFF PUPS DOG FOUNDATION</a></h1>
+
+									<!-- Nav -->
+										<nav id="nav">
+											<ul>
+												<li class="current_page_item"><a href="{{ url_for('webpage') }}">Home</a></li>
+												<li>
+													<a href="#">Shop</a>
+													<ul>
+														<li><a href="{{ url_for('shop_parents') }}">For Pawrents</a></li>
+														<li><a href="{{ url_for('shop_dogs') }}">For Fur babies</a></li>
+													</ul>
+												</li>
+												<li><a href="{{ url_for('adopt_fluff') }}">Adopt A Fluff</a></li>
+												<li><a href="{{ url_for('donate') }}">Donate</a></li>
+												<li><a href="{{ url_for('rescue_center') }}">Rescue Center</a></li>
+											</ul>
+										</nav>
+                                </div>
+                            </header>
+						<br><br><br><br><br><br>
+
+
+						<center><a href="{{ url_for('donation_details') }}" class="button icon solid fa-info-circle">MAKE A DONATION!!</a></center>
+						<br>
+						<br>
+						<br>
+						<br>
+						<br>
+						<br>
+					</div>
+				</div>
+		</div>
+
+
+
+
+					<div id="main-wrapper">
+					<div class="wrapper style1">
+						<div class="inner">
+
+							<!-- Feature 1 -->
+								<section class="container box feature1">
+									<div class="row">
+										<div class="col-12">
+											<header class="first major">
+												<h2> <center>RECENT ACTIVITY</center> </h2>
+											</header>
+											<table width="2000px" border="1">
+<!--													<tr>-->
+
+<!--														<th>-->
+<!--															First Name-->
+<!--														</th>-->
+<!--														<th>-->
+<!--															Last Name-->
+<!--														</th>-->
+<!--														<th>-->
+<!--															Amount Donated-->
+<!--														</th>-->
+
+
+<!--													</tr>-->
+												{% for i in rows %}
+												<tr>
+													<td>
+														{{ i[1] }}  {{ i[2] }}
+													</td>
+													<td>
+														{{ i[13] }}
+													</td>
+												</tr>
+												{% endfor %}
+											</table>
+
+										</div>
+									</div>
+								</section>
+						</div>
+					</div>
+					</div>
+
+
+
+
+					<div id="main-wrapper">
+					<div class="wrapper style1">
+						<div class="inner">
+
+							<!-- Feature 1 -->
+								<section class="container box feature1">
+									<div class="row">
+										<div class="col-12">
+											<p>In a world filled with uncertainties, one thing remains constant: the unwavering loyalty and love of dogs. However, not all canines are fortunate enough to experience a life of care and compassion. That is why our rescue centre for dogs stands as a beacon of hope for those in need. But we cannot do it alone. Donations play a vital role in ensuring that these furry companions receive the second chance they so rightfully deserve.</p>
+											<p>At our rescue centre, every donation contributes directly to saving the lives of abandoned, abused, and neglected dogs. Funds are used to provide medical care, vaccinations, and necessary treatments. A simple act of donating can transform a sick, starving, or injured dog into a healthy, happy pet ready for adoption. By contributing to our cause, you become a lifeline for these vulnerable animals, providing them with a safe haven where they can heal and thrive.</p>
+											<p>Dogs arriving at our rescue centre often bear emotional scars from their past. Donations enable us to provide essential behavioral training, rehabilitation, and socialization programs. These initiatives help our furry friends overcome trauma, anxiety, and fear, increasing their chances of finding forever homes. With your support, we can offer specialized care to address specific needs, whether it be helping a dog overcome aggression or assisting a timid pup in gaining confidence. Donating is an investment in the well-being and future happiness of these dogs.</p>
+											<p>Maintaining a safe and comfortable environment is crucial for the well-being of our rescue dogs. Donations are essential in providing nutritious meals, cozy bedding, and stimulating toys. Furthermore, contributions help us cover the costs of maintaining clean and hygienic facilities, ensuring the dogs are healthy and free from disease. Your donations play a pivotal role in creating an atmosphere where these animals feel loved, secure, and valued.</p>
+											<p>Donating to our rescue centre extends beyond the immediate impact on the dogs in our care. It allows us to engage in community outreach programs, spreading awareness about responsible pet ownership, adoption, and animal welfare. By educating the public, we can prevent future instances of neglect or abandonment. Additionally, donations enable us to offer low-cost or free spay/neuter programs, reducing the number of unwanted animals and combating overpopulation. Your contribution aids in building a more compassionate society for both animals and humans alike.</p>
+											<p>Donating to our rescue centre for dogs not only saves lives but also plays a pivotal role in providing a second chance for these remarkable creatures. Together, we can make a difference and give them the love and care they deserve.
+
+											</p>
+											<p>Remember, no donation is too small. Every dollar counts and makes a profound difference in the lives of these dogs. Whether it's a one-time donation or a recurring contribution, your support is invaluable. Together, we can continue to transform the lives of abandoned dogs and give them the chance to experience the joy and love they have always deserved.
+
+
+
+
+</p>
+										</div>
+									</div>
+								</section>
+						</div>
+					</div>
+					</div>
+
+
+
+					<div id="main-wrapper">
+					<div class="wrapper style1">
+						<div class="inner">
+
+							<!-- Feature 1 -->
+								<section class="container box feature1">
+									<div class="row">
+										<div class="col-12">
+											<header class="first major">
+												<h2> Join our mailing list </h2>
+											</header>
+												<form method="post" action="{{ url_for('email') }}" enctype="multipart/form-data">
+													First Name :<center><input type="text" name="fname" style="width:200px" maxlength="20"></center><br>
+													Last Name :<center> <input type="text" name="lname" style="width:200px" maxlength="20" ></center><br>
+													Email :<center> <input type="email" name="email" style="width:200px"></center><br>
+													<input type="submit" value="Join">
+												</form>
+										</div>
+									</div>
+								</section>
+						</div>
+					</div>
+					</div>
+
+<div id="footer-wrapper">
+					<footer id="footer" class="container">
+						<div class="row">
+							<div class="col-3 col-6-medium col-12-small">
+
+								<!-- Links -->
+									<section>
+										<img src="/static/images/fluffpups.jpeg" width="400px" height="450px">
+
+									</section>
+
+							</div>
+							<div class="col-3 col-6-medium col-12-small">
+
+								<!-- Links -->
+
+
+								<!-- Links -->
+
+
+							</div>
+							<div class="col-6 col-12-medium imp-medium">
+
+								<!-- About -->
+									<section>
+										<h4><strong>Fluff Pups</strong> A Dog foundation</h4>
+										<p>Hi! This is <strong>Fluff Pups</strong>, a dog foundation that rescues and
+											helps the rescued dogs to find their families!.</p>
+<!--										<a href="#" class="button alt icon solid fa-arrow-circle-right">Learn More</a>-->
+									</section>
+
+								<!-- Contact -->
+									<section>
+										<h2>Get in touch</h2>
+										<div>
+											<div class="row">
+												<div class="col-6 col-12-small">
+													<dl class="contact">
+														<dt>Twitter</dt>
+														<dd><a href="#">@fluff_pups</a></dd>
+														<dt>Facebook</dt>
+														<dd><a href="#">facebook.com/fluff_pups</a></dd>
+														<dt>Email</dt>
+														<dd>
+															<a href="#"  id="emaillink" onclick="openGmailinbox()">Click here to open Gmail Inbox</a>
+															<script>
+																function  openGmailinbox(){
+<!--
+
+																var gmailInboxUrl='https://mail.google.com/mail/u/0/';
+<!--
+																window.open(gmailInboxUrl,'_blank');
+																}
+															</script>
+														</dd>
+													</dl>
+												</div>
+												<div class="col-6 col-12-small">
+													<dl class="contact">
+														<dt>Rescue Center ADDRESS</dt>
+														<dd>
+
+															Chandigarh<br />
+															India
+														</dd>
+														<dt>Phone</dt>
+														<dd>XXXXX-XXXXX</dd>
+													</dl>
+												</div>
+											</div>
+										</div>
+									</section>
+
+							</div>
+							<div class="col-12">
+								<div id="copyright">
+									<ul class="menu">
+										<li>&copy; All rights reserved</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</footer>
+				</div>
+
+
+
+		<!-- Scripts -->
+			<script src="/static/assets/js/jquery.min.js"></script>
+			<script src="/static/assets/js/jquery.dropotron.min.js"></script>
+			<script src="/static/assets/js/browser.min.js"></script>
+			<script src="/static/assets/js/breakpoints.min.js"></script>
+			<script src="/static/assets/js/util.js"></script>
+			<script src="/static/assets/js/main.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

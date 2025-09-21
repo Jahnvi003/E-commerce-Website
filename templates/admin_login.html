@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Title</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--  <h1>Welcome Admin</h1>-->
+    <head>
+		<title>Admin</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+		</style>
+	</head>
+    <body class="homepage is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header-wrapper">
+					<div class="container">
+
+						<!-- Header -->
+							<header id="header">
+								<div class="inner">
+
+									<!-- Logo -->
+										<h1><a href="index.html" id="logo">FLUFF PUPS DOG FOUNDATION</a></h1>
+
+                                           <nav id="nav">
+
+                                               <a class="current_page_item"> <b>Welcome Admin</b>
+                                                   </a>
+
+										</nav>
+								</div>
+							</header>
+                             <div id="banner">
+								 	<form method="post" action="{{ url_for('welcome_admin') }}">
+
+										<b>Username</b> <center><input type="text" style="width: 300px" name="username"></center><br><br><br>
+
+
+										<b>Password</b> <center><input type="password" style="width: 300px" name="pass"></center><br><br><br>
+
+										<center> <input type="submit" name="submit" value="Login" style="width:300px"></center>
+
+									</form><br><br><br><br>
+							 </div>
+					</div>
+				</div>
+		</div>
+	</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+		<title>DONATE - FLUFF PUPS</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+		</style>
+	</head>
+<body class="homepage is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header-wrapper">
+					<div class="container">
+
+						<!-- Header -->
+							<header id="header">
+								<div class="inner">
+
+									<!-- Logo -->
+										<h1><a href="{{ url_for('webpage') }}" id="logo">FLUFF PUPS DOG FOUNDATION</a></h1>
+
+									<!-- Nav -->
+										<nav id="nav">
+											<ul>
+												<li class="current_page_item"><a href="{{ url_for('webpage') }}">Home</a></li>
+												<li>
+													<a href="#">Shop</a>
+													<ul>
+														<li><a href="{{ url_for('shop_parents') }}">For Pawrents</a></li>
+														<li><a href="{{ url_for('shop_dogs') }}">For Fur babies</a></li>
+													</ul>
+												</li>
+												<li><a href="{{ url_for('adopt_fluff') }}">Adopt A Fluff</a></li>
+												<li><a href="{{ url_for('donate') }}">Donate</a></li>
+												<li><a href="{{ url_for('rescue_center') }}">Rescue Center</a></li>
+											</ul>
+										</nav>
+                                </div>
+                            </header>
+
+						<br><br><br>
+                      <center><h2><b> Your Details </b></h2></center>
+                      <form method="post" action="{{ url_for('donate_form_cc') }}" enctype="multipart/form-data">
+<!--						  <b>Chosen Donation : </b>-->
+<!--						  <b> {{ donation }}</b><br>-->
+<!--						  <b>Fixed Amount : </b><br>-->
+<!--						  <input type="text" value="{{ amount }}" required name="donation_level">-->
+<!--						  <br>-->
+						  <b> Chosen Amount : </b><br>
+						  <input type="text" value="{{ user_amount }}" required name="custom" style="width:200px"><br>
+                        <b>First Name</b>
+                        <input type="text" name="f_name" style="width:200px" maxlength="20" required>
+                        <b>Last Name
+                        </b>
+                        <input type="text" name="l_name" style="width:200px" maxlength="20" required>
+                        <b>Email</b>
+                        <input type="email" name="email" style="width:200px" required><br>
+                        <b>Phone Number</b>
+                        <input type="tel" name="phone_number" style="width:200px" required maxlength="10"><br>
+                        <b> Address</b>
+                        <input type="text" name="address" required>
+                        <b>City</b>
+                        <input type="text" name="city" style="width:200px" required>
+                        <b>State</b>
+                        <input type="text" name="state" style="width:200px" required>
+                        <b>Postal Code</b>
+                        <input type="text" name="postal_code" style="width:200px" required>
+                        <b> Country</b>
+                        <input type="text" name="country" style="width:200px" required>
+
+
+						<center><h2><b>Credit Card details</b></h2></center>
+							<b>Card Number:</b>
+    <input type="text" name="c_number" style="width:200px"><br>
+    <b>Card expiry date:</b>
+    <input type="date" name="c_date" style="width:200px"><br>
+							<b>CVV: </b>
+    <input type="password" name="cvv" style="width:100px" maxlength="3"><br>
+						  <input type="submit" value="Continue">
+						</form>
+
+					</div>
+				</div>
+		</div>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+		<title>UPDATE ADOPTABLE DOGS</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+				form{
+				    width:100%;
+				    background-color:white;
+				    }
+				tr,td,th{
+				    border:1px solid black;
+				    text-align:center;
+				    }
+				   tr:nth-child(even){
+				    background-color:lightgray;
+				    }
+
+		</style>
+	</head>
+<body class="homepage is-preload">
+	<div id="page-wrapper">
+<!--		&lt;!&ndash; Header &ndash; &gt;-->
+		<div id="header-wrapper">
+			<div class="container">
+<!--				&lt;!&ndash; Header &ndash;&gt;-->
+				<header id="header">
+					<div class="inner">
+
+<!--						&lt;!&ndash; Logo &ndash;&gt;-->
+						<h1><a href="#" id="logo"> Welcome Admin!</a></h1>
+<!--						&lt;!&ndash; Nav &ndash;&gt;-->
+						<nav id="nav">
+							<ul>
+
+								<li>
+													<a href="{{ url_for('product_info') }}">Add Items for Shop</a>
+
+												</li>
+												<li><a href="{{ url_for('dog_info') }}">Add DOgs for adoption</a></li>
+<!--												<li><a href="right-sidebar.html">Donate</a></li>-->
+												<li><a href="{{ url_for('center_info') }}">Add Centers for Rescue</a></li>
+												<li><a href="{{ url_for('admin_logout') }}">Log Out</a></li>
+											</ul>
+										</nav>
+
+								</div>
+							</header><br><br><br>
+
+<form action="{{ url_for('update_dog') }}" method ="post" enctype="multipart/form-data">
+    <table>
+        <tr>
+            <td> <b>ID</b> </td>
+            <td>
+                <input type="text" value = "{{ rows[0] }}" name = "id" readonly>
+            </td>
+        </tr>
+        <tr>
+            <td> <b>NAME</b> </td>
+            <td>
+                <input type="text" value = "{{ rows[1] }}" name = "name">
+            </td>
+        </tr>
+        <tr>
+            <td> <b>TYPE</b> </td>
+            <td>
+                <input type="text" value = "{{ rows[2] }}" name = "type">
+            </td>
+        </tr>
+        <tr>
+            <td> <b>AGE</b> </td>
+            <td>
+                <input type="text" value = "{{ rows[3] }}" name = "age">
+            </td>
+        </tr>
+        <tr>
+            <td> <b>WEIGHT</b> </td>
+            <td>
+                <input type="text" value = "{{ rows[4] }}" name = "weight">
+            </td>
+        </tr>
+        <tr>
+            <td> <b>INFO</b> </td>
+            <td>
+                <input type="text" value = "{{ rows[5] }}" name = "info">
+            </td>
+        </tr>
+        <tr>
+            <td> <b>PICTURE</b> </td>
+            <td>
+                <input type="text" value = "{{ rows[6] }}" name = "picture" readonly >
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <input type="submit" value="Update">
+            </td>
+        </tr>
+
+    </table>
+</form>
+            </div>
+
+
+
+</body>
+</html>

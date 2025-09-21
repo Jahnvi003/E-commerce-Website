@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+	<title>Buy a Product!</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+		</style>
+	</head>
+
+
+<body class="homepage is-preload">
+		<div id="page-wrapper">
+
+			<!-- Header -->
+				<div id="header-wrapper">
+					<div class="container">
+
+						<!-- Header -->
+							<header id="header">
+								<div class="inner">
+
+									<!-- Logo -->
+										<h1><a href="{{ url_for('webpage') }}" id="logo">FLUFF PUPS DOG FOUNDATION</a></h1>
+
+									<!-- Nav -->
+										<nav id="nav">
+											<ul>
+												<li class="current_page_item"><a href="{{ url_for('webpage') }}">Home</a></li>
+												<li>
+													<a href="#">Shop</a>
+													<ul>
+														<li><a href="{{ url_for('shop_parents') }}">For Pawrents</a></li>
+														<li><a href="{{ url_for('shop_dogs') }}">For Fur babies</a></li>
+													</ul>
+												</li>
+												<li><a href="{{ url_for('adopt_fluff') }}">Adopt A Fluff</a></li>
+												<li><a href="{{ url_for('donate') }}">Donate</a></li>
+												<li><a href="{{ url_for('rescue_center') }}">Rescue Center</a></li>
+											</ul>
+										</nav>
+                                </div>
+                            </header><br><br><br>
+                        <form method="post" action="{{ url_for('untitled2') }}" enctype="multipart/form-data">
+    <b>Name of the product :</b>
+	<input type="text" value="{{ rows[1] }}" name="p_name" ><br>
+    <b>Price of the product</b>
+    <input type="text" value="{{ rows[3] }}" name="price"><br>
+    <b>First Name</b>
+    <input type="text" name="f_name" maxlength="20" style="width:200px"><br>
+    <b>Last Name</b>
+    <input type="text" name="l_name" maxlength="20" style="width:200px"><br>
+    <b>Shipping Address</b>
+    <input type="text" name="address"><br>
+							<b>Email</b>
+							<input type="email" name="email" style="width:200px"><br>
+    <b>Credit Card details:
+    Card Number:</b>
+    <input type="text" name="c_number" style="width:200px"><br>
+    <b>Card expiry date:</b>
+    <input type="date" name="e_date" style="width:200px"><br>
+    <b>CVV:</b>
+    <input type="password" name="cvv" maxlength="3" style="width:100px"><br>
+							<input type="submit" value="Buy Product" class="button icon solid fa-info-circle">
+
+
+
+</form>
+                    </div>
+                </div>
+        </div>
+
+
+</body>
+</html>

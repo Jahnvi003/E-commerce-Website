@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+		<title>MANAGE RESCUE CENTER</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="/static/assets/css/main.css" />
+		<link rel="stylesheet" href="/static/assets/css/input_btn.css">
+		<style>
+			.font-color{
+				color:white !important;
+				text-align:center !important;
+				}
+				table{
+				    width:100%;
+				    background-color:white;
+				    }
+				tr,td,th{
+				    border:1px solid black;
+				    text-align:center;
+				    }
+				   tr:nth-child(even){
+				    background-color:lightgray;
+				    }
+
+		</style>
+	</head>
+<body class="homepage is-preload">
+	<div id="page-wrapper">
+<!--		&lt;!&ndash; Header &ndash; &gt;-->
+		<div id="header-wrapper">
+			<div class="container">
+<!--				&lt;!&ndash; Header &ndash;&gt;-->
+				<header id="header">
+					<div class="inner">
+
+<!--						&lt;!&ndash; Logo &ndash;&gt;-->
+						<h1><a href="#" id="logo"> Welcome Admin!</a></h1>
+<!--						&lt;!&ndash; Nav &ndash;&gt;-->
+						<nav id="nav">
+							<ul>
+
+								<li>
+													<a href="{{ url_for('product_info') }}">Add Items for Shop</a>
+
+												</li>
+												<li><a href="{{ url_for('dog_info') }}">Add DOgs for adoption</a></li>
+<!--												<li><a href="right-sidebar.html">Donate</a></li>-->
+												<li><a href="{{ url_for('center_info') }}">Add Centers for Rescue</a></li>
+												<li><a href="{{ url_for('admin_logout') }}">Log Out</a></li>
+											</ul>
+										</nav>
+
+								</div>
+							</header><br><br><br>
+<table width="2000px" border="1">
+  <tr>
+    <th>
+        <b>ID</b>
+    </th>
+      <th>
+          <b>NAME</b>
+      </th>
+      <th>
+          <b>EMAIL</b>
+      </th>
+      <th>
+          <b>ADDRESS</b>
+      </th>
+      <th>
+          <b>CITY</b>
+      </th>
+      <th>
+          <b>STATE</b>
+      </th>
+      <th>
+          <b>ZIP</b>
+      </th>
+      <th>
+          <b>CELL</b>
+      </th>
+      <th>
+          <b>OCCUPATION</b>
+      </th>
+      <th>
+          <b>DOG NAME</b>
+      </th>
+      <th>
+          <b>HOURS THE DOG WOULD BE ALONE</b>
+      </th>
+      <th>
+          <b>ADULTS</b>
+      </th>
+      <th>
+          <b>CHILDREN</b>
+      </th>
+<!--      <th>-->
+<!--          PETS-->
+<!--      </th>-->
+<!--      <th>-->
+<!--          SPECIES-->
+<!--      </th>-->
+<!--      <th>-->
+<!--          BREED-->
+<!--      </th>-->
+      <th>
+          <b>DRIVER'S LICENSE</b>
+      </th>
+      <th>
+          <b>SIGNATURE</b>
+      </th>
+  </tr>
+    {% for i in rows %}
+    <tr>
+        <td>
+            {{ i[0] }}
+        </td>
+        <td>
+            {{ i[1] }}
+        </td>
+        <td>
+            {{ i[2] }}
+        </td>
+        <td>
+            {{ i[3] }}
+        </td>
+        <td>
+            {{ i[4] }}
+        </td>
+        <td>
+            {{ i[5] }}
+        </td>
+        <td>
+            {{ i[6] }}
+        </td>
+        <td>
+            {{ i[7] }}
+        </td>
+        <td>
+            {{ i[8] }}
+        </td>
+        <td>
+            {{ i[9] }}
+        </td>
+        <td>
+            {{ i[10] }}
+        </td>
+        <td>
+            {{ i[11] }}
+        </td>
+        <td>
+            {{ i[12] }}
+        </td>
+<!--        <td>-->
+<!--            {{ i[13] }}-->
+<!--        </td>-->
+<!--        <td>-->
+<!--            {{ i[14] }}-->
+<!--        </td>-->
+<!--        <td>-->
+<!--            {{ i[15] }}-->
+<!--        </td>-->
+        <td>
+            {{ i[13] }}
+        </td>
+        <td>
+            <img src="/static/images/{{ i[16] }}" width="200px" height="250 px">
+            {{ i[14] }}
+        </td>
+    </tr>
+    {% endfor %}
+
+
+</table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
